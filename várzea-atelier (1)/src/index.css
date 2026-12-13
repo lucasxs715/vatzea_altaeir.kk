@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-mineral-canvas: #f7f5f0;
+  --color-travertine-soft: #efece5;
+  --color-stone-border: #e2ddd3;
+  --color-ebony-ink: #1b1917;
+  --color-ebony-deep: #141210;
+  --color-walnut-dark: #26201a;
+  --color-stone-muted: #5a534a;
+  --color-brass-accent: #8b6b43;
+  --color-brass-hover: #735734;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-mineral-canvas);
+    color: var(--color-ebony-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
